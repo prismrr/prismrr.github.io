@@ -33,3 +33,23 @@ tittleongoing:
 professorteam:
   pt-BR: Pesquisadores
   en: Researchers
+
+tittlelevel:
+  pt-BR: Nível
+  en: Level
+
+levelgraduacao:
+  pt-BR: Graduação
+  en: Undergraduate
+
+levelespecializacao:
+  pt-BR: Especialização
+  en: Specialization
+
+levelmba:
+  pt-BR: MBA
+  en: MBA
+
+levelmestradoprofissional:
+  pt-BR: Mestrado Profissional
+  en: Professional Master's
