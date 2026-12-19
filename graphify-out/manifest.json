@@ -1,0 +1,290 @@
+{
+  "assets/js/html5shiv.js": {
+    "mtime": 1773069426.4481707,
+    "seen": 1797623160.88191,
+    "ast_hash": "62ac572189514315ebfb31c43a225009",
+    "semantic_hash": "62ac572189514315ebfb31c43a225009"
+  },
+  "assets/js/init (BirbMachine's conflicted copy 2014-10-05).js": {
+    "mtime": 1773069426.4495068,
+    "seen": 1797623160.8819134,
+    "ast_hash": "31c7d130807e9d63a43f62a5455b3ec9",
+    "semantic_hash": "31c7d130807e9d63a43f62a5455b3ec9"
+  },
+  "assets/js/init.js": {
+    "mtime": 1773069426.4495068,
+    "seen": 1797623160.8819153,
+    "ast_hash": "6567071925189936de36e8cb82aa22cc",
+    "semantic_hash": "6567071925189936de36e8cb82aa22cc"
+  },
+  "assets/js/lightbox.js": {
+    "mtime": 1773069426.4495068,
+    "seen": 1797623160.881916,
+    "ast_hash": "b480d96403549ed69411e2e12c049023",
+    "semantic_hash": "b480d96403549ed69411e2e12c049023"
+  },
+  "assets/js/skel-panels.min.js": {
+    "mtime": 1773069426.4495068,
+    "seen": 1797623160.8819168,
+    "ast_hash": "e095d494b3fd46f3babdc8e81617af59",
+    "semantic_hash": "e095d494b3fd46f3babdc8e81617af59"
+  },
+  "assets/js/skel.min.js": {
+    "mtime": 1773069426.4495068,
+    "seen": 1797623160.8819172,
+    "ast_hash": "4be8841be22a5683b9ce5ef5e567aa7b",
+    "semantic_hash": "4be8841be22a5683b9ce5ef5e567aa7b"
+  },
+  ".github/workflows/jekyll.yml": {
+    "mtime": 1773069426.2171319,
+    "seen": 1797623160.8819177,
+    "ast_hash": "ea6bb1d9ffaf94b297dc7431464a71dd",
+    "semantic_hash": "ea6bb1d9ffaf94b297dc7431464a71dd"
+  },
+  "CLAUDE.md": {
+    "mtime": 1797622523.4298325,
+    "seen": 1797623160.8819182,
+    "ast_hash": "0e954b3d49cd52430e083173e0f47ea3",
+    "semantic_hash": "0e954b3d49cd52430e083173e0f47ea3"
+  },
+  "LICENSE.txt": {
+    "mtime": 1773069426.2172945,
+    "seen": 1797623160.8819187,
+    "ast_hash": "22e9a69c0fed5c2558f94d30936ceb4d",
+    "semantic_hash": "22e9a69c0fed5c2558f94d30936ceb4d"
+  },
+  "README.md": {
+    "mtime": 1773069910.578,
+    "seen": 1797623160.881919,
+    "ast_hash": "a5d6cd28ab67ed3c8cbb6055d00469e4",
+    "semantic_hash": "a5d6cd28ab67ed3c8cbb6055d00469e4"
+  },
+  "_config.yml": {
+    "mtime": 1773069426.2172945,
+    "seen": 1797623160.8819194,
+    "ast_hash": "1ed2c4e59c8265cdfedb496ddc7f9a13",
+    "semantic_hash": "1ed2c4e59c8265cdfedb496ddc7f9a13"
+  },
+  "_data/docspage.yml": {
+    "mtime": 1773069426.2172945,
+    "seen": 1797623160.8819203,
+    "ast_hash": "fcf739c16c28e63bbf152c95ac311c91",
+    "semantic_hash": "fcf739c16c28e63bbf152c95ac311c91"
+  },
+  "_data/index.yml": {
+    "mtime": 1773069426.2175868,
+    "seen": 1797623160.8819206,
+    "ast_hash": "24bbbf42395311d7d5d5060513d056b8",
+    "semantic_hash": "24bbbf42395311d7d5d5060513d056b8"
+  },
+  "_data/infra.yml": {
+    "mtime": 1773069426.2175868,
+    "seen": 1797623160.881921,
+    "ast_hash": "760b4e73413a29853ff237e6b4cae9d4",
+    "semantic_hash": "760b4e73413a29853ff237e6b4cae9d4"
+  },
+  "_data/menu.yml": {
+    "mtime": 1773069426.2175868,
+    "seen": 1797623160.8819215,
+    "ast_hash": "2f83eac9be127d32c8048e4d088cb928",
+    "semantic_hash": "2f83eac9be127d32c8048e4d088cb928"
+  },
+  "_data/plataformas.yml": {
+    "mtime": 1773069426.2175868,
+    "seen": 1797623160.881922,
+    "ast_hash": "aa77197e3cf26217d93fd9720497681f",
+    "semantic_hash": "aa77197e3cf26217d93fd9720497681f"
+  },
+  "_data/team.yml": {
+    "mtime": 1773069426.2175868,
+    "seen": 1797623160.8819225,
+    "ast_hash": "329e5bf163e488380dc56df43bfb1326",
+    "semantic_hash": "329e5bf163e488380dc56df43bfb1326"
+  },
+  "_includes/my-gallery.html": {
+    "mtime": 1773069426.2175868,
+    "seen": 1797623160.881923,
+    "ast_hash": "ca698073281bc4320e7ed03624827f66",
+    "semantic_hash": "ca698073281bc4320e7ed03624827f66"
+  },
+  "_includes/nav.html": {
+    "mtime": 1773069426.2178047,
+    "seen": 1797623160.8819237,
+    "ast_hash": "83b8e3e3e0c0ee2e99bc6f5d4f35849d",
+    "semantic_hash": "83b8e3e3e0c0ee2e99bc6f5d4f35849d"
+  },
+  "_includes/sidebar.html": {
+    "mtime": 1773069426.2178047,
+    "seen": 1797623160.881924,
+    "ast_hash": "3721f06640f6b2154d373ba488b261ac",
+    "semantic_hash": "3721f06640f6b2154d373ba488b261ac"
+  },
+  "_layouts/default.html": {
+    "mtime": 1773069960.2555299,
+    "seen": 1797623160.8819244,
+    "ast_hash": "1ffd659cb72cba2b8f9923d969d532ec",
+    "semantic_hash": "1ffd659cb72cba2b8f9923d969d532ec"
+  },
+  "_layouts/post.html": {
+    "mtime": 1773069426.2179794,
+    "seen": 1797623160.8819249,
+    "ast_hash": "c033778d62c5b769b9bfc5c4c6d23fd8",
+    "semantic_hash": "c033778d62c5b769b9bfc5c4c6d23fd8"
+  },
+  "_posts/2017-08-20-hello-site.md": {
+    "mtime": 1773069426.2179794,
+    "seen": 1797623160.8819256,
+    "ast_hash": "63e862e5bbb7050b3de85d123661841c",
+    "semantic_hash": "63e862e5bbb7050b3de85d123661841c"
+  },
+  "_posts/2019-02-14-usb-bootable.md": {
+    "mtime": 1773069426.2179794,
+    "seen": 1797623160.8819258,
+    "ast_hash": "d41d8cd98f00b204e9800998ecf8427e",
+    "semantic_hash": "d41d8cd98f00b204e9800998ecf8427e"
+  },
+  "blog/index.html": {
+    "mtime": 1773069426.4495068,
+    "seen": 1797623160.8819263,
+    "ast_hash": "26292b6fbb61bc8102deb8f6b0312297",
+    "semantic_hash": "26292b6fbb61bc8102deb8f6b0312297"
+  },
+  "docs.html": {
+    "mtime": 1774014934.5354142,
+    "seen": 1797623160.881927,
+    "ast_hash": "4c2f4fbaff7a1dac28ae749d4040e9d6",
+    "semantic_hash": "4c2f4fbaff7a1dac28ae749d4040e9d6"
+  },
+  "index.html": {
+    "mtime": 1773069426.4495068,
+    "seen": 1797623160.8819275,
+    "ast_hash": "d526ec403a5ab73e00fb51546d1b9a3b",
+    "semantic_hash": "d526ec403a5ab73e00fb51546d1b9a3b"
+  },
+  "old/left-sidebar.html": {
+    "mtime": 1773069426.4495068,
+    "seen": 1797623160.881928,
+    "ast_hash": "3e2800f8fb9251cd99f8c7967b275cb8",
+    "semantic_hash": "3e2800f8fb9251cd99f8c7967b275cb8"
+  },
+  "old/no-sidebar.html": {
+    "mtime": 1773069426.4497488,
+    "seen": 1797623160.8819282,
+    "ast_hash": "785ec75c376f00698523248812f662d4",
+    "semantic_hash": "785ec75c376f00698523248812f662d4"
+  },
+  "old/right-sidebar.html": {
+    "mtime": 1773069426.4497488,
+    "seen": 1797623160.8819287,
+    "ast_hash": "ee0055a4273313e0c161cbc73600779a",
+    "semantic_hash": "ee0055a4273313e0c161cbc73600779a"
+  },
+  "plataformas.html": {
+    "mtime": 1773069426.5311704,
+    "seen": 1797623160.8819292,
+    "ast_hash": "aae966eb23b3db82c2c8adae9a8590a4",
+    "semantic_hash": "aae966eb23b3db82c2c8adae9a8590a4"
+  },
+  "projects/automailx_rodrigo/automailx_page.html": {
+    "mtime": 1773069426.5329542,
+    "seen": 1797623160.8819296,
+    "ast_hash": "b3c3d27d27ef70faf1593d2d623ef639",
+    "semantic_hash": "b3c3d27d27ef70faf1593d2d623ef639"
+  },
+  "projects/handio_joao/handio_page.html": {
+    "mtime": 1773069426.5329542,
+    "seen": 1797623160.8819299,
+    "ast_hash": "f949bbcc47bdce92c89719f158b2f1bc",
+    "semantic_hash": "f949bbcc47bdce92c89719f158b2f1bc"
+  },
+  "projects/kraken_daniel/kraken_page.html": {
+    "mtime": 1773069426.5329542,
+    "seen": 1797623160.8819306,
+    "ast_hash": "e01cf2ff5031ef268dc44f5911def926",
+    "semantic_hash": "e01cf2ff5031ef268dc44f5911def926"
+  },
+  "projects/v2c_kevin/v2c_page.html": {
+    "mtime": 1773069426.5329542,
+    "seen": 1797623160.881931,
+    "ast_hash": "010a4347fd7a3f817f2785babcf7382c",
+    "semantic_hash": "010a4347fd7a3f817f2785babcf7382c"
+  },
+  "structure_group.html": {
+    "mtime": 1773069426.5329542,
+    "seen": 1797623160.8819315,
+    "ast_hash": "e8a90a111ab828f0bf6d6dc0c79cb61b",
+    "semantic_hash": "e8a90a111ab828f0bf6d6dc0c79cb61b"
+  },
+  "team.html": {
+    "mtime": 1773069426.5329542,
+    "seen": 1797623160.8819318,
+    "ast_hash": "ec8394a1d98cb798bd7906f98fc29605",
+    "semantic_hash": "ec8394a1d98cb798bd7906f98fc29605"
+  },
+  "papers/tccs/TCC_2_DanielG.pdf": {
+    "mtime": 1773069426.4521708,
+    "seen": 1797623160.8819323,
+    "ast_hash": "4b3abaed164de3cc07b61eafcf62046c",
+    "semantic_hash": "4b3abaed164de3cc07b61eafcf62046c"
+  },
+  "papers/tccs/TCC_2_Deluca.pdf": {
+    "mtime": 1773069426.4531708,
+    "seen": 1797623160.8819327,
+    "ast_hash": "d2e8fd82c52542d362599d6363a454ec",
+    "semantic_hash": "d2e8fd82c52542d362599d6363a454ec"
+  },
+  "papers/tccs/TCC_2_Jo_Pinto.pdf": {
+    "mtime": 1773069426.4551706,
+    "seen": 1797623160.8819332,
+    "ast_hash": "270235c697a21b64c3b8f93e70246326",
+    "semantic_hash": "270235c697a21b64c3b8f93e70246326"
+  },
+  "papers/tccs/TCC_2_Joao_Paulo.pdf": {
+    "mtime": 1773069426.4751706,
+    "seen": 1797623160.881934,
+    "ast_hash": "05279209753140a049f5efdaf3ddf993",
+    "semantic_hash": "05279209753140a049f5efdaf3ddf993"
+  },
+  "papers/tccs/TCC_2_Kevin.pdf": {
+    "mtime": 1773069426.4761705,
+    "seen": 1797623160.8819344,
+    "ast_hash": "c4eb9d1fa762c622531d425fa5432656",
+    "semantic_hash": "c4eb9d1fa762c622531d425fa5432656"
+  },
+  "papers/tccs/TCC_2_Larissa.pdf": {
+    "mtime": 1773069426.4861705,
+    "seen": 1797623160.881935,
+    "ast_hash": "0c2b061046d910f5d64e1aaa588c5c1a",
+    "semantic_hash": "0c2b061046d910f5d64e1aaa588c5c1a"
+  },
+  "papers/tccs/TCC_2_Luarkian.pdf": {
+    "mtime": 1773069426.4911704,
+    "seen": 1797623160.8819358,
+    "ast_hash": "105d5c66b5318ee0b52a5d4b3f8aef10",
+    "semantic_hash": "105d5c66b5318ee0b52a5d4b3f8aef10"
+  },
+  "papers/tccs/TCC_2_PEDRO_ALEPH.pdf": {
+    "mtime": 1774013868.2029366,
+    "seen": 1797623160.8819363,
+    "ast_hash": "cca8cff3da4bf0895a0949e713d5373e",
+    "semantic_hash": "cca8cff3da4bf0895a0949e713d5373e"
+  },
+  "papers/tccs/TCC_2_Rafael.pdf": {
+    "mtime": 1773069426.4961705,
+    "seen": 1797623160.8819368,
+    "ast_hash": "9d493c9814290707bfd73cd4258ff39d",
+    "semantic_hash": "9d493c9814290707bfd73cd4258ff39d"
+  },
+  "papers/tccs/TCC_2_RodrigoTavares.pdf": {
+    "mtime": 1773069426.4991705,
+    "seen": 1797623160.8819375,
+    "ast_hash": "2fd9417bac7e17b3d6117c165f701ff7",
+    "semantic_hash": "2fd9417bac7e17b3d6117c165f701ff7"
+  },
+  "papers/tccs/tcc_2_Natalia_Almada.pdf": {
+    "mtime": 1774014851.9895346,
+    "seen": 1797623160.8819377,
+    "ast_hash": "0a41708860888bf38cfc27cfeb41c2c4",
+    "semantic_hash": "0a41708860888bf38cfc27cfeb41c2c4"
+  }
+}
