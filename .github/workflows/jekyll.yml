@@ -4,26 +4,61 @@ on:
   push:
     branches: [ master ]
   pull_request:
-    branches: [ master ]
+    branches: [ master, develop ]
+  workflow_dispatch:
+
+# Queue runs of the same branch so an older build never publishes last
+concurrency:
+  group: ${{ github.workflow }}-${{ github.ref }}
+  cancel-in-progress: false
 
 jobs:
   build:
-
     runs-on: ubuntu-latest
-
+    permissions:
+      contents: read
     steps:
-    - uses: actions/checkout@v2
-    - name: Build the site in the jekyll/builder container
+    - uses: actions/checkout@v7
+    - uses: ruby/setup-ruby@v1
+      with:
+        ruby-version: "3.4"
+        bundler-cache: true
+    - name: Build the site
+      env:
+        JEKYLL_ENV: production
       run: |
-        docker run \
-        -v ${{ github.workspace }}:/srv/jekyll -v ${{ github.workspace }}/_site:/srv/jekyll/_site \
-        jekyll/builder:latest /bin/bash -c "chmod -R 777 /srv/jekyll && jekyll build --future"
+        rm -rf _site
+        bundle exec jekyll build --future
+    - name: Check the generated site
+      run: |
+        set -e
+        for page in index team docs plataformas structure_group; do
+          test -s "_site/$page.html"
+          test -s "_site/en/$page.html"
+        done
+        grep -qx 'prismrr.com.br' _site/CNAME
+        test -f _site/.nojekyll
+    - uses: actions/upload-artifact@v7
+      with:
+        name: site
+        path: _site
+        include-hidden-files: true
+        if-no-files-found: error
 
+  deploy:
+    needs: build
+    if: github.ref == 'refs/heads/master' && github.event_name != 'pull_request'
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    steps:
+    - uses: actions/download-artifact@v8
+      with:
+        name: site
+        path: _site
     - name: Push the site to the gh-pages branch
-      if: ${{ github.event_name == 'push' }}
+      working-directory: _site
       run: |
-        sudo chown $( whoami ):$( whoami ) ${{ github.workspace }}/_site
-        cd ${{ github.workspace }}/_site
         git init -b gh-pages
         git config user.name ${{ github.actor }}
         git config user.email ${{ github.actor }}@users.noreply.github.com

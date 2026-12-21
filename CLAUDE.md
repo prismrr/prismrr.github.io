@@ -4,7 +4,7 @@ This file provides guidance to Claude Code (claude.ai/code) when working with co
 
 ## What this is
 
-Jekyll static site for PRISM, a research group (Optimized and Safe Embedded Systems) in the Department of Computer Science at the Federal University of Roraima (UFRR). It is published at https://prismrr.github.io. The site is bilingual: Portuguese (default) and English.
+Jekyll static site for PRISM, a research group (Optimized and Safe Embedded Systems) in the Department of Computer Science at the Federal University of Roraima (UFRR). It is published at https://prismrr.com.br. The site is bilingual: Portuguese (default) and English.
 
 ## Commands
 
@@ -19,11 +19,11 @@ There are no tests or linters. To check a change, build the site and look at bot
 
 ## Deployment
 
-`.github/workflows/jekyll.yml` runs on every push to `master`. It builds the site in the `jekyll/builder` Docker image and force-pushes `_site/` to the `gh-pages` branch, which is what GitHub Pages serves. Merging to `master` therefore publishes the site. `_site/` and `.jekyll-cache/` are committed to the repo, but that copy is stale build output: edit the source files, not `_site/`.
+`.github/workflows/jekyll.yml` runs on every push to `master` and on pull requests to `master` and `develop`. The `build` job installs the gems pinned in `Gemfile.lock`, builds the site and checks that the main pages exist in both languages and that `CNAME` is present. On `master`, the `deploy` job then force-pushes the result to the `gh-pages` branch, which is what GitHub Pages serves. Merging to `master` therefore publishes the site. The custom domain comes from the root `CNAME` file: never edit it in `gh-pages`, because the next deploy overwrites that branch. `_site/` and `.jekyll-cache/` are committed to the repo, but that copy is stale build output: edit the source files, not `_site/`.
 
 ## i18n architecture (jekyll-polyglot)
 
-- `_config.yml` sets `languages: ["pt-BR", "en"]` and `default_lang: "pt-BR"`. Polyglot renders every page once per language, and the English copies go under `/en/`. `old/` is excluded.
+- `_config.yml` sets `languages: ["pt-BR", "en"]` and `default_lang: "pt-BR"`. Polyglot renders every page once per language, and the English copies go under `/en/`. `old/` and `papers/` are excluded, so PDFs exist only under `/papers/`.
 - Translatable strings are kept out of the HTML. Each page starts with `{% assign lang = site.active_lang %}` and looks strings up as `{{ site.data.<file>['<key>'][lang] }}`.
 - Each `_data/*.yml` file belongs to one page: `index.yml` → `index.html`, `docspage.yml` → `docs.html`, `team.yml` → `team.html`, `plataformas.yml` → `plataformas.html`, `infra.yml` → `structure_group.html`, and `menu.yml` → nav and footer (`_includes/nav.html`, `_layouts/default.html`). Every key holds both a `pt-BR:` and an `en:` value. When you add a string, add both.
 - Proper names, paper titles and similar content are written directly in the page HTML and are not translated.
