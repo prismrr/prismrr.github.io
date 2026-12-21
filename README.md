@@ -11,7 +11,6 @@ Install packages:
 sudo dnf install -y ruby-devel rubygem-jekyll
 bundle install
 bundle exec jekyll serve
-bundle exec jekyll serve
 ```
 
 # Deploy
