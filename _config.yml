@@ -9,9 +9,13 @@ hello:
 
 languages: ["pt-BR", "en"]
 default_lang: "pt-BR"
-exclude_from_localization: ["old"]
+exclude_from_localization: ["old", "papers"]
 parallel_localization: true
 
 # gallery
 imagesurl: "/assets/images/gallery/"
 thumbsurl: "/assets/images/thumbs/"
+
+# build output
+include: [".nojekyll"]
+exclude: ["CLAUDE.md", "README.md", "graphify-out", "Gemfile", "Gemfile.lock", "vendor"]
