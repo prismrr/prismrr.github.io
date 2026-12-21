@@ -4,7 +4,7 @@ This file provides guidance to Claude Code (claude.ai/code) when working with co
 
 ## What this is
 
-Jekyll static site for PRISM, a research group (Optimized and Safe Embedded Systems) in the Department of Computer Science at the Federal University of Roraima (UFRR). It is published at https://prismrr.github.io. The site is bilingual: Portuguese (default) and English.
+Jekyll static site for PRISM, a research group (Optimized and Safe Embedded Systems) in the Department of Computer Science at the Federal University of Roraima (UFRR). It is published at https://prismrr.com.br. The site is bilingual: Portuguese (default) and English.
 
 ## Commands
 
@@ -19,7 +19,7 @@ There are no tests or linters. To check a change, build the site and look at bot
 
 ## Deployment
 
-`.github/workflows/jekyll.yml` runs on every push to `master`. It builds the site in the `jekyll/builder` Docker image and force-pushes `_site/` to the `gh-pages` branch, which is what GitHub Pages serves. Merging to `master` therefore publishes the site. `_site/` and `.jekyll-cache/` are committed to the repo, but that copy is stale build output: edit the source files, not `_site/`.
+`.github/workflows/jekyll.yml` runs on every push to `master` and on pull requests to `master` and `develop`. The `build` job installs the gems pinned in `Gemfile.lock`, builds the site and checks that the main pages exist in both languages and that `CNAME` is present. On `master`, the `deploy` job then force-pushes the result to the `gh-pages` branch, which is what GitHub Pages serves. Merging to `master` therefore publishes the site. The custom domain comes from the root `CNAME` file: never edit it in `gh-pages`, because the next deploy overwrites that branch. `_site/` and `.jekyll-cache/` are committed to the repo, but that copy is stale build output: edit the source files, not `_site/`.
 
 ## i18n architecture (jekyll-polyglot)
 
