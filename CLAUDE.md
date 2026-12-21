@@ -23,7 +23,7 @@ There are no tests or linters. To check a change, build the site and look at bot
 
 ## i18n architecture (jekyll-polyglot)
 
-- `_config.yml` sets `languages: ["pt-BR", "en"]` and `default_lang: "pt-BR"`. Polyglot renders every page once per language, and the English copies go under `/en/`. `old/` is excluded.
+- `_config.yml` sets `languages: ["pt-BR", "en"]` and `default_lang: "pt-BR"`. Polyglot renders every page once per language, and the English copies go under `/en/`. `old/` and `papers/` are excluded, so PDFs exist only under `/papers/`.
 - Translatable strings are kept out of the HTML. Each page starts with `{% assign lang = site.active_lang %}` and looks strings up as `{{ site.data.<file>['<key>'][lang] }}`.
 - Each `_data/*.yml` file belongs to one page: `index.yml` → `index.html`, `docspage.yml` → `docs.html`, `team.yml` → `team.html`, `plataformas.yml` → `plataformas.html`, `infra.yml` → `structure_group.html`, and `menu.yml` → nav and footer (`_includes/nav.html`, `_layouts/default.html`). Every key holds both a `pt-BR:` and an `en:` value. When you add a string, add both.
 - Proper names, paper titles and similar content are written directly in the page HTML and are not translated.
